@@ -1,3 +1,5 @@
+[🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md)
+
 # Olá, eu sou o Rodolfo Curvo 👋
 
 Profissional de operações comerciais e financeiras B2B (câmbio e comércio exterior) em **transição para tecnologia**, com foco em **análise de dados** e **cibersegurança**.
